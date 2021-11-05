@@ -1,5 +1,5 @@
 Welcome to the TinyBook wiki!  
-[Downloads](https://github.com/Github73840134/TinyBook/wiki/Downloads) [The Manual](user/repo/master/README.md)
+[Downloads](https://github.com/Github73840134/TinyBook/wiki/Downloads) [The Manual](https://github.com/Github73840134/TinyBook/README.md)
 You can download the library by using the download button on the code page.
 
 Or if you are using linux (with git,python3,wget,bash) use the following command:
