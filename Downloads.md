@@ -1,0 +1,2 @@
+[Download Shell File (git): https://tinybookdownload.sethedwards.repl.co/cli/human](https://tinybookdownload.sethedwards.repl.co/cli/human "Click to download shell file")  
+[Download Shell File (no git): https://tinybookdownload.sethedwards.repl.co/mcli/human](https://tinybookdownload.sethedwards.repl.co/mcli/human "Click to download shell file")
